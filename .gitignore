@@ -1,0 +1,28 @@
+# Gradle & Android build outputs
+.gradle/
+build/
+app/build/
+captures/
+.cxx/
+*.apk
+*.aab
+*.ap_
+
+# IDE & local environment
+.idea/
+*.iml
+local.properties
+.DS_Store
+Thumbs.db
+
+# Large offline ONNX / KenLM binary models & archives (fetch via download_*.py)
+app/src/main/assets/asr/*.onnx
+app/src/main/assets/asr/*.bin
+*.tar.bz2
+*.arpa
+*.tmp
+*.meta
+
+# Python cache
+__pycache__/
+*.pyc

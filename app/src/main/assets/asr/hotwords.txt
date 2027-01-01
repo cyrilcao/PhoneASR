@@ -1,0 +1,45 @@
+# 地空通信 (ATC) 核心缩写与术语
+FL : 3.0
+QNH : 3.5
+QFE : 3.5
+ILS : 3.5
+VOR : 3.0
+TCAS : 3.5
+ATIS : 3.5
+RNAV : 3.0
+GOMUS : 3.5
+BTO : 3.5
+P234 : 3.5
+CCA : 3.0
+CES : 3.0
+CSN : 3.0
+
+# 波音 (Boeing) 核心机务术语
+EICAS : 3.5
+PFC : 3.5
+ACE : 3.0
+EEC : 3.5
+PSEU : 3.5
+FMC : 3.5
+MAT : 3.5
+ADIRU : 3.5
+PRSOV : 3.5
+旁通销 : 3.5
+气源车 : 3.0
+
+# 空客 (Airbus) 核心机务术语
+ECAM : 3.5
+ELAC : 3.5
+SEC : 3.0
+FAC : 3.0
+BSCU : 3.5
+LGCIU : 3.5
+CFDS : 3.5
+PFR : 3.5
+MCDU : 3.5
+FMGC : 3.5
+FADEC : 3.5
+BMC : 3.5
+ADIRS : 3.5
+MEL : 3.5
+跳开关 : 3.0

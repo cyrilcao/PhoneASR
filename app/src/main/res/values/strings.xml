@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Phone ASR</string>
+    <string name="title_hotwords">动态热词配置 (每行一个，支持 词条 : 权重，权重上限 4.0)</string>
+    <string name="hint_hotwords">例如:\nFL : 3.0\nQNH : 3.5\nEICAS : 3.5\n旁通销 : 3.5</string>
+    <string name="status_loading">状态: 引擎与模型校验加载中...</string>
+    <string name="status_ready">状态: 就绪</string>
+    <string name="status_recording">状态: 正在录音与声纹识别...</string>
+    <string name="status_replaying">状态: 正在离线回放评测 WAV...</string>
+    <string name="btn_start_record">开始识别</string>
+    <string name="btn_stop_record">停止录音</string>
+    <string name="btn_wav_eval">WAV评测</string>
+    <string name="btn_reset_session">清空</string>
+    <string name="btn_tune">调参</string>
+    <string name="title_result">说话人对话与转写流输出:</string>
+    <string name="permission_denied">录音权限被拒绝，无法进行语音识别</string>
+</resources>
